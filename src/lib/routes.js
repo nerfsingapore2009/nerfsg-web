@@ -96,6 +96,14 @@ export const ROUTES = [
     changefreq: 'monthly',
   },
   {
+    path: '/2026-review',
+    title: '2026 Year in Review',
+    description:
+      'NerfSG in 2026: every game we ran, the days we will remember, the parks we played and the people who made it happen.',
+    priority: '0.6',
+    changefreq: 'yearly',
+  },
+  {
     path: '/2025-review',
     title: '2025 Year in Review',
     description:

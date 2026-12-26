@@ -10,7 +10,7 @@ const NAV_LINKS = [
   { to: '/guides',       label: 'How to Play' },
   { to: '/hvz',          label: 'HvZ' },
   { to: '/faq',          label: 'FAQ' },
-  { to: '/2025-review',  label: '2025 Review' },
+  { to: '/2026-review',  label: '2026 Review' },
   { to: '/contact',      label: 'Contact' },
 ]
 

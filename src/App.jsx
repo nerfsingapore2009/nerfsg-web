@@ -20,6 +20,7 @@ const Guides      = lazy(() => import('./pages/Guides'))
 const FAQ         = lazy(() => import('./pages/FAQ'))
 const Contact     = lazy(() => import('./pages/Contact'))
 const Review2025  = lazy(() => import('./pages/Review2025'))
+const Review2026  = lazy(() => import('./pages/Review2026'))
 const Leaderboard = lazy(() => import('./pages/Leaderboard'))
 const Roadmap     = lazy(() => import('./pages/Roadmap'))
 const Gallery     = lazy(() => import('./pages/Gallery'))
@@ -85,6 +86,7 @@ export default function App() {
                 <Route path="/faq" element={<FAQ />} />
                 <Route path="/contact" element={<Contact />} />
                 <Route path="/2025-review" element={<Review2025 />} />
+                <Route path="/2026-review" element={<Review2026 />} />
                 <Route path="/leaderboard" element={<Leaderboard />} />
                 <Route path="/roadmap" element={<Roadmap />} />
                 <Route path="/gallery" element={<Gallery />} />
