@@ -98,7 +98,7 @@ export const MOMENTS = [
   { date: '27 and 28 June', title: 'Hobbies Fair 2026', photo: '0627',
     text: 'Our crew ran the NerfSG booth again.',
     alt: 'Visitors gathered around the NerfSG booth' },
-  { date: '5 July', title: 'Youth Day at *SCAPE', photo: '0705',
+  { date: '5 and 6 July', title: 'Youth Day at *SCAPE', photo: '0705',
     text: 'We set up tents and targets in the *SCAPE carpark and brought foam to the public.',
     alt: 'A crew member giving a briefing in a carpark set up as an arena' },
   { date: '15 August', title: '17th anniversary', photo: '0815',
